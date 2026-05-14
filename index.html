@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/wipro-practice/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wipro Interview Practice</title>
+    <script>
+      // Restore path after GitHub Pages 404 redirect
+      var redirect = sessionStorage.getItem('spa-redirect');
+      if (redirect) {
+        sessionStorage.removeItem('spa-redirect');
+        // Strip the basename prefix before handing to React Router
+        var base = '/wipro-practice';
+        var path = redirect.startsWith(base) ? redirect.slice(base.length) : redirect;
+        window.history.replaceState(null, '', base + (path || '/'));
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
